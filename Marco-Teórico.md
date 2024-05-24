@@ -8,32 +8,33 @@ Jupyter Notebook ofrece un entorno ideal para la ciencia de datos y la simulaci�
 
 Librerías y Herramientas Utilizadas
 
-    SQLite.- Es una biblioteca de software que proporciona una base de datos relacional ligera y autocontenida. Es especialmente útil para almacenar y gestionar datos de tamaño pequeño a mediano sin necesidad de configurar un servidor de bases de datos completo.
+* SQLite.- Es una biblioteca de software que proporciona una base de datos relacional ligera y autocontenida. Es especialmente útil para almacenar y gestionar datos de tamaño pequeño a mediano sin necesidad de configurar un servidor de bases de datos completo.
 
-imagen
+![imagen](https://github.com/Edwiwi7/Trabajo-Grupo6/assets/166577898/94dd94b3-d947-4c52-b762-45b5241e5bc6)
 
-    Pandas.- Es una librería de Python para la manipulación y análisis de datos. Ofrece estructuras de datos flexibles, como DataFrames, que permiten manejar y operar con datos de manera eficiente y sencilla. Es fundamental para la limpieza y transformación de datos.
 
-imagen
+* Pandas.- Es una librería de Python para la manipulación y análisis de datos. Ofrece estructuras de datos flexibles, como DataFrames, que permiten manejar y operar con datos de manera eficiente y sencilla. Es fundamental para la limpieza y transformación de datos.
 
-    NumPy.- Es una librería de Python para computación científica. Proporciona soporte para matrices y grandes arreglos multidimensionales, junto con una amplia colección de funciones matemáticas para operar con estos arreglos de manera eficiente.
+![imagen](https://github.com/Edwiwi7/Trabajo-Grupo6/assets/166577898/6171e1e3-2c29-4eac-84c2-f406d589f8cf)
 
-imagen
+* NumPy.- Es una librería de Python para computación científica. Proporciona soporte para matrices y grandes arreglos multidimensionales, junto con una amplia colección de funciones matemáticas para operar con estos arreglos de manera eficiente.
 
-    Seaborn.- Es una librería de visualización de datos basada en Matplotlib. Ofrece una interfaz de alto nivel para dibujar gráficos estadísticos atractivos y bien informados. Es especialmente útil para visualizar distribuciones de datos y relaciones entre variables.
+![imagen](https://github.com/Edwiwi7/Trabajo-Grupo6/assets/166577898/ae83e7c6-0d59-4127-8789-37a865bad5a8)
 
-imagen
+* Seaborn.- Es una librería de visualización de datos basada en Matplotlib. Ofrece una interfaz de alto nivel para dibujar gráficos estadísticos atractivos y bien informados. Es especialmente útil para visualizar distribuciones de datos y relaciones entre variables.
 
-    Matplotlib.- Es una librería de Python para la creación de gráficos estáticos, animados e interactivos. Es altamente configurable y se utiliza para generar una amplia variedad de gráficos, desde simples diagramas de líneas hasta complejas visualizaciones 3D.
+![imagen](https://github.com/Edwiwi7/Trabajo-Grupo6/assets/166577898/2b9d7010-2b49-4c27-b467-423d630375fa)
 
-imagen
+* Matplotlib.- Es una librería de Python para la creación de gráficos estáticos, animados e interactivos. Es altamente configurable y se utiliza para generar una amplia variedad de gráficos, desde simples diagramas de líneas hasta complejas visualizaciones 3D.
 
-    Bokeh.- Es una librería de visualización de datos interactiva que permite crear gráficos y dashboards atractivos en el navegador web. Es ideal para construir visualizaciones interactivas que facilitan la exploración y el análisis de datos.
+![imagen](https://github.com/Edwiwi7/Trabajo-Grupo6/assets/166577898/817a821b-a29a-469e-9b18-b975b31e8cfa)
 
-imagen
+* Bokeh.- Es una librería de visualización de datos interactiva que permite crear gráficos y dashboards atractivos en el navegador web. Es ideal para construir visualizaciones interactivas que facilitan la exploración y el análisis de datos.
 
-    Pywaker.- También conocido como Panel, es una herramienta que permite la creación de aplicaciones web y dashboards interactivos. Se integra bien con otras librerías de visualización como Bokeh y Matplotlib, proporcionando una interfaz de usuario para la exploración de datos en tiempo real.
+![imagen](https://github.com/Edwiwi7/Trabajo-Grupo6/assets/166577898/32655180-6254-4931-b9bd-5bec33795011)
 
-imagen
+* Pygwlaker.- Es una librería de Python diseñada para facilitar la creación de visualizaciones de datos interactivas y exploratorias. Su nombre combina "Python" y "Grafana", ya que toma inspiración de las capacidades de visualización y análisis de datos de Grafana, pero está diseñada para integrarse fácilmente con el ecosistema de Python.
+
+![imagen](https://github.com/Edwiwi7/Trabajo-Grupo6/assets/166577898/15021e59-14f7-4817-8194-bfdb32ca11c1)
 
 Estas herramientas no solo simplifican el proceso de análisis de datos, sino que también permiten comunicar de manera efectiva los resultados obtenidos, brindando así una mayor comprensión y capacidad de toma de decisiones basada en datos.
