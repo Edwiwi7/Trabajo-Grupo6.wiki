@@ -78,8 +78,20 @@ A continuación, se desglosa la descripción de cada columna presente en el conj
 ![imagen](https://github.com/Edwiwi7/Trabajo-Grupo6/assets/166577898/3596c3eb-12ee-4374-9bed-c482b79c862a)
 
 
-
 # 4. Descripción de los pasos realizados en el proyecto
+
+Para llevar a cabo el proyecto se procedió a tratar los datos para su análisis integrando su calidad, utilidad e integrida, de aceurdo a la explicación a continuación:
+
+1.- Recopilación de datos: El primer paso es recopilar los datos "Restaurant_Scores_-_LIVES_Standard.csv" y sfscores.sqlite. Ambos archivos se escogieron debido a su relacion en un identificador unico para los negocios de comida en San Francisco.
+
+2.- Para iniciar se procede con el análisis exploratorio de datos, se importan librerias necesarias para :
+import numpy as np 
+import pandas as pd 
+import sqlite3
+import matplotlib.pyplot
+import seaborn as sns
+
+
 
 # 5. Conclusiones
 
